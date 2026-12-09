@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 실습 폴더 — 처음 할 일 세 가지
 
 이 폴더에는 실습 둘이 들어 있습니다: 통합 모듈 실습(`module/`)과 레거시 현대화 실습(`modernize/` — 15:30 종합 실습). 두 실습의 설치는 Claude에게 한 번에 맡깁니다. 교안은 이 폴더에 없습니다 — 따로 받은 교안 묶음 `lab-교안.zip`에 있습니다(아래 「교안」).
@@ -53,3 +54,6 @@ setup.md를 읽고 두 실습 환경을 설치한 뒤 점검까지 해 줘
 
 Claude 없이 설치하려면 `setup.md`의 「목표 상태」 표와 「순서」를 따릅니다. module 명령 예는 `module/app/HELP.md`의 「1. 손으로 설치 (이 폴더 `app`에서)」 절에, 레거시 현대화 실습의 단계 명령은 `modernize/setup.md`의 「순서」에 있습니다(`modernize` 폴더에서 실행).
 module 가상환경 Python은 Windows `.venv\Scripts\python.exe`, macOS · Linux `.venv/bin/python`입니다. 끝나면 실습 폴더(`lab`)로 돌아와 `py check_setup.py`(macOS · Linux는 `python3 check_setup.py`)로 점검합니다.
+=======
+# AI_Agent_Code_-
+>>>>>>> 7cabb443778dd872792d0f2ab1b16ee27cc7c6ec
